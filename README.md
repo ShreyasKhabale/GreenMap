@@ -29,7 +29,7 @@ The frontend includes Dashboard, GIS Explorer, Solar Analysis, Wind Analysis, AH
 
 ## Architecture
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     Browser["React + TypeScript UI\nMapLibre GL"] --> API["Node.js / Express server"]
     API -->|"/api/v1 proxy"| FastAPI["Python / FastAPI"]
@@ -43,11 +43,11 @@ flowchart TD
     AHP --> DB
     ML --> DB
     Ingest --> Sources["GeoBoundaries · WRI · NASA POWER\nSRTM · OSM · Sentinel-2 STAC"]
-\`\`\`
+```
 
 ### GIS suitability pipeline
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
     A["Select region"] --> B["Resolve boundary + data"]
     B --> C["Build resource / terrain grids"]
@@ -56,7 +56,7 @@ flowchart LR
     E --> F["AHP-weighted overlay"]
     F --> G["Suitability classes + summaries"]
     G --> H["Cache / API / map / PDF"]
-\`\`\`
+```
 
 The pipeline uses criteria such as solar irradiation, wind speed, temperature/air-density proxies, slope, land/exclusion masks, grid proximity, and road proximity. Review the GIS pipeline and data-ingestion implementation before using outputs for a real site decision.
 
@@ -86,25 +86,25 @@ The pipeline uses criteria such as solar irradiation, wind speed, temperature/ai
 
 ### 1. Clone and install
 
-\`\`\`bash
+```bash
 git clone https://github.com/ShreyasKhabale/GreenMap.git
 cd GreenMap
 npm ci
-\`\`\`
+```
 
 ### 2. Configure environment
 
 Windows PowerShell:
 
-\`\`\`powershell
+```powershell
 Copy-Item .env.example .env
-\`\`\`
+```
 
 macOS / Linux:
 
-\`\`\`bash
+```bash
 cp .env.example .env
-\`\`\`
+```
 
 | Variable | Purpose |
 |---|---|
@@ -121,62 +121,62 @@ Never commit real credentials. The database layer initializes local SQLite stora
 
 Windows PowerShell:
 
-\`\`\`powershell
+```powershell
 py -3.11 -m venv .venv
 .\\.venv\\Scripts\\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r backend/requirements.txt
-\`\`\`
+```
 
 macOS / Linux:
 
-\`\`\`bash
+```bash
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 pip install -r backend/requirements.txt
-\`\`\`
+```
 
 For backend tests, also install:
 
-\`\`\`bash
+```bash
 pip install -r backend/requirements-dev.txt
-\`\`\`
+```
 
 ### 4. Start the application
 
 The development script starts Express, serves Vite middleware, and proxies /api/v1 requests to FastAPI. By default, the sidecar target is http://127.0.0.1:8001.
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 Open http://localhost:3000.
 
 If the FastAPI sidecar does not start automatically, start it separately from the repository root in another terminal with the virtual environment activated:
 
-\`\`\`bash
+```bash
 python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8001
-\`\`\`
+```
 
 FastAPI docs are available at http://127.0.0.1:8001/api/v1/docs when the backend is running.
 
 ### 5. Build and checks
 
-\`\`\`bash
+```bash
 npm run lint
 npm run build
 pytest backend/tests -q
-\`\`\`
+```
 
 ### Docker
 
 A production Dockerfile is included:
 
-\`\`\`bash
+```bash
 docker build -t greenmap .
 docker run --rm -p 8080:8080 --env-file .env greenmap
-\`\`\`
+```
 
 The container health check targets /healthz. Configure required external credentials and data access through environment variables. A successful image build does not guarantee third-party data services, database credentials, or CARTO access are valid at runtime.
 
@@ -226,7 +226,7 @@ Suitability scores depend on datasets, preprocessing, model assumptions, chosen 
 
 ## Repository structure
 
-\`\`\`text
+```text
 .
 ├── backend/
 │   ├── app/
@@ -246,7 +246,7 @@ Suitability scores depend on datasets, preprocessing, model assumptions, chosen 
 ├── Dockerfile
 ├── package.json
 └── vite.config.ts
-\`\`\`
+```
 
 ## License
 
