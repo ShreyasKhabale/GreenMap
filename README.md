@@ -1,5 +1,7 @@
 # GreenMap
 
+![GreenMap project banner](docs/assets/greenmap-banner.svg)
+
 **A GIS and machine-learning workspace for exploring solar and wind energy suitability across India.**
 
 GreenMap combines geospatial data ingestion, terrain and climate analysis, multi-criteria decision analysis (MCDA), machine-learning experiments, and interactive map-based exploration. It is a decision-support prototype, not a site survey, engineering approval, or investment recommendation.
@@ -247,6 +249,10 @@ Suitability scores depend on datasets, preprocessing, model assumptions, chosen 
 ├── package.json
 └── vite.config.ts
 ```
+
+## Visual assets and demo captures
+
+The banner above is an original project illustration, not a live map result or dashboard screenshot. No verified production dashboard capture or recorded demo is currently included in this repository. Add genuine screenshots only after the frontend and GIS API are running together with the required data services configured.
 
 ## License
 
