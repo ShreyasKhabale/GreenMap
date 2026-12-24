@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">GreenMap — renewable energy GIS</title>
+  <desc id="desc">An illustrative India-focused geospatial map with terrain grid, solar panels, wind turbines, and renewable resource layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071A18"/><stop offset=".55" stop-color="#0C2424"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14532D"/><stop offset=".55" stop-color="#65A30D"/><stop offset="1" stop-color="#FDE047"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#BBF7D0"/><stop offset="1" stop-color="#22C55E"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1600" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="1170" cy="220" r="320" fill="#22C55E" opacity=".11" filter="url(#glow)"/>
+  <g opacity=".15" stroke="#86EFAC" fill="none">
+    <path d="M780 50C970 10 1120 110 1270 60S1500 70 1600 20M760 110C950 70 1110 170 1270 120S1500 130 1600 80M740 180C940 140 1110 240 1290 190S1500 200 1600 150M720 250C930 210 1100 310 1310 260S1500 270 1600 220M700 320C920 280 1100 380 1330 330S1510 340 1600 290M680 390C900 350 1110 450 1350 400S1520 410 1600 360"/>
+    <path d="M850 0V480M920 0V480M990 0V480M1060 0V480M1130 0V480M1200 0V480M1270 0V480M1340 0V480M1410 0V480M1480 0V480M1550 0V480"/>
+  </g>
+  <g transform="translate(790 40)">
+    <path d="M207 12 256 25 286 49 312 50 323 78 355 94 350 123 378 139 361 165 376 186 355 214 365 240 341 263 350 287 321 304 313 335 285 349 272 382 244 389 224 421 195 414 177 390 149 382 133 350 110 335 100 306 77 294 85 264 60 246 72 213 54 191 73 166 66 140 90 115 102 86 125 70 137 37 166 30 185 9Z" fill="url(#land)" stroke="#BBF7D0" stroke-width="3"/>
+    <path d="M100 128 330 125M82 200 352 198M91 275 333 278M149 75 226 395M224 37 140 356" stroke="#ECFCCB" stroke-width="2" opacity=".35" fill="none"/>
+    <g fill="#FDE047" stroke="#365314" stroke-width="2">
+      <circle cx="180" cy="150" r="13"/><circle cx="260" cy="205" r="17"/><circle cx="155" cy="270" r="12"/><circle cx="292" cy="300" r="10"/><circle cx="215" cy="340" r="12"/>
+    </g>
+    <g fill="#22C55E" stroke="#052E16" stroke-width="2"><circle cx="128" cy="185" r="10"/><circle cx="305" cy="155" r="10"/><circle cx="235" cy="255" r="12"/><circle cx="180" cy="315" r="9"/></g>
+    <path d="M210 150 260 205 155 270 235 255 292 300" stroke="#F0FDF4" stroke-width="3" stroke-dasharray="7 7" fill="none" opacity=".8"/>
+  </g>
+  <g transform="translate(90 115)">
+    <text x="0" y="0" fill="#F8FAFC" font-family="Inter,Arial,sans-serif" font-size="64" font-weight="750">Green<tspan fill="#4ADE80">Map</tspan></text>
+    <text x="3" y="48" fill="#BBF7D0" font-family="Inter,Arial,sans-serif" font-size="21" letter-spacing="3">RENEWABLE ENERGY GIS &amp; SPATIAL ANALYTICS</text>
+    <text x="3" y="112" fill="#CBD5E1" font-family="Inter,Arial,sans-serif" font-size="24">Explore solar and wind suitability</text>
+    <text x="3" y="146" fill="#CBD5E1" font-family="Inter,Arial,sans-serif" font-size="24">through geospatial data and analysis.</text>
+    <g transform="translate(0 190)" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="650">
+      <rect width="120" height="38" rx="19" fill="#14532D" stroke="#4ADE80"/><text x="60" y="25" text-anchor="middle" fill="#DCFCE7">GIS</text>
+      <rect x="136" width="120" height="38" rx="19" fill="#14532D" stroke="#4ADE80"/><text x="196" y="25" text-anchor="middle" fill="#DCFCE7">AHP / MCDA</text>
+      <rect x="272" width="100" height="38" rx="19" fill="#14532D" stroke="#4ADE80"/><text x="322" y="25" text-anchor="middle" fill="#DCFCE7">ML</text>
+    </g>
+  </g>
+  <g transform="translate(1260 85)" stroke="#D1FAE5" fill="none" stroke-linecap="round">
+    <path d="M0 285V40" stroke-width="7"/><circle cx="0" cy="40" r="9" fill="#DCFCE7"/>
+    <path d="M0 40 0 -16M0 40 50 62M0 40 -49 63" stroke-width="6"/>
+    <path d="M135 290 135 110M135 110 135 63M135 110 177 128M135 110 94 130" stroke-width="5"/>
+  </g>
+  <g transform="translate(1415 270)">
+    <path d="M0 90 38 0 76 90Z" fill="#365314" stroke="#86EFAC" stroke-width="3"/>
+    <path d="M18 90 52 12 106 90Z" fill="#166534" stroke="#BBF7D0" stroke-width="3"/>
+    <path d="M30 52H90M23 71H98M46 22H61" stroke="#FDE68A" stroke-width="3"/>
+  </g>
+  <text x="1530" y="445" text-anchor="end" fill="#64748B" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="2">PROJECT ILLUSTRATION · NOT A LIVE ANALYSIS SCREENSHOT</text>
+</svg>
