@@ -230,6 +230,7 @@ Suitability scores depend on datasets, preprocessing, model assumptions, chosen 
 
 ```text
 .
+├── docs/assets/           # Project banner artwork
 ├── backend/
 │   ├── app/
 │   │   ├── db/                 # SQLite / PostgreSQL + PostGIS persistence
